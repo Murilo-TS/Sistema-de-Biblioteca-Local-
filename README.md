@@ -5,4 +5,4 @@ Esse é um sistema simples para acessar, com usuário e senha, um CRUD de Livros
 ## IDE
 ![VSCode](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visualstudiocode)
 ## BANCO DE DADOS
-![MySQL](https://img.shields.io/badge/MySQL-cyan?style=for-the-badge&logo=MySQL)
+![MySQL](https://img.shields.io/badge/MySQL-yellow?style=for-the-badge&logo=MySQL)
