@@ -22,7 +22,7 @@ def verific():
     user = camp_user.get()
     key = camp_key.get()
 
-    if user == 'Murilo'and key == "1213":
+    if user == 'Mur♣eee'and key == "1213":
         resultado.configure(text='Sucess', text_color='green')
         project.after(2000, entrada())
         close()
