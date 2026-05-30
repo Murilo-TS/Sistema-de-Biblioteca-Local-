@@ -9,7 +9,7 @@ class BibliotecaApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Sistema de Biblioteca")
-        self.root.iconbitmap("C:/Users/muril/OneDrive/Área de Trabalho/BibliotecaLogo.ico")
+        self.root.iconbitmap("C:/Caminho/Imagem_logo.ico")
         self.root.geometry("800x500")
         self.crud = LivroCRUD()
 
