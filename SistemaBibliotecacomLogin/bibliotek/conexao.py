@@ -10,7 +10,7 @@ class Conexao:
             self.conexao = mysql.connector.connect(
                 host="localhost",   #servidor local, no caso, na máquina
                 user="root",          # user padrão
-                password="adM132#",    # senha
+                password="adM12#",    # senha
                 database="biblioteca",  #nome do banco de dados
                 port=3300             # trocar se estiver usando outra porta
             )
